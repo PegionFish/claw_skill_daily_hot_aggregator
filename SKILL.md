@@ -108,6 +108,25 @@ python3 wechat_push.py --test "群ID"
 }
 ```
 
+## 📰 新闻源（国内外科技/军事）
+
+### 国内科技
+- 36氪 (https://36kr.com/information/tech/)
+- 机器之心 (https://www.jiqizhixin.com/)
+- 量子位 (https://www.1baijia.com/)
+- IT之家 (https://www.ithome.com/)
+
+### 国内军事
+- 观察者网 (https://www.guancha.cn/)
+- 澎湃新闻 (https://www.thepaper.cn/)
+- 腾讯军事 (https://new.qq.com/om/mil/)
+
+### 国际科技
+- TechCrunch、The Verge、Wired、Ars Technica
+
+### 国际军事
+- Defense News、Jane's Defence、Military Times
+
 ## ⏰ 定时任务配置
 
 使用 OpenClaw cron 功能设置自动收集：
@@ -117,6 +136,13 @@ python3 wechat_push.py --test "群ID"
 任务名：🔥 每日热榜收集
 时间：每天 09:00
 功能：自动收集四平台热榜数据并保存
+```
+
+### 新闻聚合收集（每天 9:15）
+```
+任务名：📰 国内外新闻聚合
+时间：每天 09:15
+功能：自动收集科技/军事/社会新闻并整理要点
 ```
 
 ### 小红书热榜收集（每天 9:30）
@@ -202,3 +228,7 @@ hot_reports/
 ## 📄 许可证
 
 MIT License
+
+---
+
+> 📰 `news-aggregator` v1.0.3 已整合（国内外社会、科技、军事新闻）
