@@ -1,0 +1,17 @@
+# Generated reports
+hot_reports/*.json
+hot_reports/cron.log
+
+# Python
+__pycache__/
+*.pyc
+
+# Sibling project dirs (these live in workspace root, not in skill)
+ai-hedge-fund/
+aihf_agent.py
+financial-analyzer-lite/
+investment-briefing/
+
+# OpenClaw workspace files
+MEMORY.md
+.dreams/
